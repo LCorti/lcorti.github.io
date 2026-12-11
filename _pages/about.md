@@ -8,6 +8,8 @@ redirect_from:
   - /about.html
 ---
 
-I work on **tools** and **methods** for diagnosing large **vision and language models**. My work sits at the intersection of NLP and explainable AI, where I develop rigorous **evaluations** and integrate modern vision and language models into end-to-end **applications**. I have hands-on experience with frameworks such as PyTorch, Hugging Face Transformers, and spaCy, and I am particularly interested in building reliable and robust multimodal systems and workflows.
+Applied AI engineer, specialised in NLP and in evaluating LLM and vision-language model (VLM) systems. I developed methods and tools to diagnose the behaviours of LLMs and VLMs. I have also delivered NLP pipelines and platforms covering data ingestion, transformer-based analysis, and web deployment.
+I have 4+ years of hands-on experience with ML frameworks such as PyTorch, Hugging Face Transformers, and spaCy.
+I am particularly interested in building reliable and robust multimodal systems and workflows.
 
-I am currently pursuing a PhD at Delft University of Technology, supervised by [Jie Yang](https://yangjiera.github.io/) and [Geert-Jan Houben](https://www.wis.ewi.tudelft.nl/houben). Previously, I worked as a Research Assistant at Politecnico di Milano, where I also received my MSc and BSc in Computer Science and Engineering.
+I am currently pursuing a PhD at Delft University of Technology (expected ending Feb. 2027). Previously, I worked as a Research Assistant at Politecnico di Milano, where I also received my MSc and BSc in Computer Science and Engineering.
